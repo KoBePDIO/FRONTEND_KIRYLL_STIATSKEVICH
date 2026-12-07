@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ЛР №16. Пользовательские объекты в JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <h2>Задание 1. Создание объекта и доступ к свойствам</h2>
+    <p>Свойства объекта <code>book</code> выводятся с помощью точечной и скобочной нотации.</p>
+    <button id="show-book">Показать свойства книги</button>
+    <pre id="book-result"></pre>
+
+    <h2>Задание 2. Методы объекта и this</h2>
+    <button id="show-method">Вызвать метод книги</button>
+    <p id="method-result"></p>
+
+    <h2>Задание 3. Удаление и проверка свойств</h2>
+    <button id="check-property">Удалить и проверить свойство</button>
+    <pre id="property-result"></pre>
+
+    <h2>Задание 4. Перебор свойств объекта</h2>
+    <button id="iterate-object">Перебрать свойства</button>
+    <pre id="iteration-result"></pre>
+
+    <h2>Задание 5. Вложенные объекты</h2>
+    <button id="show-nested">Показать вложенные свойства</button>
+    <pre id="nested-result"></pre>
+
+    <h2>Задание 6. Телефонный справочник</h2>
+    <form id="contact-form">
+        <label>Имя: <input name="name" required></label>
+        <label>Телефон: <input name="phone" type="tel" required></label>
+        <label>Город: <input name="city"></label>
+        <button type="submit">Добавить контакт</button>
+    </form>
+    <p><label>Поиск: <input id="contact-search"></label></p>
+    <p id="contact-count"></p>
+    <ul id="contact-list"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>

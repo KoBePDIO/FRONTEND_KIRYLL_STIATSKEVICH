@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Камень, ножницы, бумага</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <h1>Камень, ножницы, бумага</h1>
+    <p>Выберите ход и сыграйте против компьютера.</p>
+
+    <div class="moves" aria-label="Ваш ход">
+      <button type="button" data-move="rock">🪨 Камень</button>
+      <button type="button" data-move="scissors">✂️ Ножницы</button>
+      <button type="button" data-move="paper">📄 Бумага</button>
+    </div>
+
+    <p id="result" aria-live="polite">Сделайте первый ход!</p>
+    <p class="score">Счёт: <span id="score">0 : 0</span></p>
+  </main>
+</body>
+</html>
